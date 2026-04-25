@@ -1,0 +1,77 @@
+/* Reset yar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+}
+
+/* Navigation */
+nav {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 15px;
+}
+
+nav img {
+  width: 120px;
+  margin: 10px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+nav img:hover {
+  transform: scale(1.1);
+}
+
+/* Headings */
+h1, h2, h3 {
+  margin: 20px 0;
+}
+
+/* Paragraph */
+p {
+  margin: 15px;
+  font-size: 18px;
+}
+
+/* Images gudaha content */
+img.content-img {
+  width: 250px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* Video */
+video {
+  margin: 20px;
+  border-radius: 10px;
+}
+
+/* Audio */
+audio {
+  margin: 20px;
+}
+
+/* List */
+ul {
+  list-style: none;
+  margin: 20px;
+}
+
+ul li {
+  margin: 10px;
+}
+
+/* Footer */
+footer {
+  margin-top: 30px;
+  padding: 15px;
+  background-color: rgba(0, 0, 0, 0.7);
+}
